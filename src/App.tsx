@@ -36,7 +36,7 @@ export default function App() {
   // ❗ CHALLENGE: This can crash when pokemon is null - could we use optional chaining
   // to fix this? Could we set a default value incase our data is empty too e.g.
 
-  const imageUrl = pokemon?.sprites.front_default;
+  const imageUrl = pokemon?.sprites?.front_default;
   const firstAbility = pokemon?.abilities[0].ability.name;
   const primaryType = pokemon?.types[0].type.name;
 
